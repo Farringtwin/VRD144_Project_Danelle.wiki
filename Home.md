@@ -20,13 +20,13 @@ While playing the game, the player will be required to perform certain controlle
 **Interactions**:
 > •	Percussion- White – strike down against the corresponding ‘drum’ spot
 > > Look into adding cymbals as a secondary advanced mechanic, as an after class polishing project
-> •	String- Blue – hold trigger and slide left and right against the notation line until finished
-> •	Plucked- Red- pull towards self (like a pluck or a strum)
-> •	Black- Vocals- hold trigger and slide vertically up and down until finished.
+< •	String- Blue – hold trigger and slide left and right against the notation line until finished
+ •	Plucked- Red- pull towards self (like a pluck or a strum)
+ •	Black- Vocals- hold trigger and slide vertically up and down until finished.
 > (These will be added to final project depending on available time)
-> •	Brass-Yellow- press/hold the corresponding finger triggers
-> •	Winds-Green - press/hold the corresponding finger with controller held sideways
-> •	Keyboard – violet – strike down with controller against the notation line
+< •	Brass-Yellow- press/hold the corresponding finger triggers
+ •	Winds-Green - press/hold the corresponding finger with controller held sideways
+ •	Keyboard – violet – strike down with controller against the notation line
 
 **Locomotion**: Within the rhythm portion of the game, locomotion will be restricted to room scale movement, as scene in Beat Saber and Deemo.  The environment of the game room will extend beyond the player in order to show the notes easily.
 > Note for Development- As I wish for the room to include a modeled environment and animated characters, to include diagetic elements such as patterns or the models themselves reacting depending on score (such as a tree blooming if you reach 2000 pts, etc), I will need to test to see if this becomes to busy if set on the same plane as the notes themselves, or if elevating the notes and player above is a better solution, though I worry having no floor may become disconcerting to some players.
