@@ -1,9 +1,9 @@
-**### Untitled Rhythm Game**
+### **Untitled Rhythm Game**
 Working Title idea "Rhythm and Soul"?
 
-**## Game Concept:** Rhythm forms the heart of music, but the notes and instruments form the melody and soul.  The overarching World/Story Concept for the game is to explore the idea that our differences and similarities are what makes us all work together, as illustrated thematically through discussion of harmony via color and music.  While this will mostly effect the story and art (not yet in development), this idea of many disparate things coming together to make something beautiful and fun will be demonstrated in gameplay through the breakdown of the standard rhythm game 'notes' to represent different instruments.  This should allow for complexity of play and a decent difficulty curve capability without simply 'spamming' more notes at the player but instead weaving together a more complex variety of 'instruments' in the song.
+## **Game Concept:** Rhythm forms the heart of music, but the notes and instruments form the melody and soul.  The overarching World/Story Concept for the game is to explore the idea that our differences and similarities are what makes us all work together, as illustrated thematically through discussion of harmony via color and music.  While this will mostly effect the story and art (not yet in development), this idea of many disparate things coming together to make something beautiful and fun will be demonstrated in gameplay through the breakdown of the standard rhythm game 'notes' to represent different instruments.  This should allow for complexity of play and a decent difficulty curve capability without simply 'spamming' more notes at the player but instead weaving together a more complex variety of 'instruments' in the song.
 
-**## INSPIRATIONS:** 
+## **INSPIRATIONS:** 
 
 **Deemo:Reborn**- I wish to expand the concept introduced with this game of having an explorable, unlockable world and story as framework for the rhythm game aspect itself.  (Not yet in Development)  As well, the simplicity of the UI during the game mode is a big inspiration for how I wish to set up the one for this one.
 
@@ -11,7 +11,7 @@ Working Title idea "Rhythm and Soul"?
 
 **Theatrhytm Series**- While it's likely in other games as well, this is the first game I saw including a combination of taps and slides and directionality for the notes.  I have incorporated the idea of sliding notes into the Vocal and Strings interactions.  As well, the presentation of the story characters performing actions in the background behind the music is one I would like to incorporate when I reach the story and animation phase.
 
-**## Game Play**
+## **Game Play**
 While playing the game, the player will be required to perform certain controller actions in certain locations when the indicators hit that location.  Different ‘instruments,’ and thus different controller actions, are indicated by different color of symbols, and must be performed when the symbol reaches the notation line and position.  Notes will progress toward the player back to front, with the proper timing for interaction with the note - the 'beat'- being when the note reaches the plane of the UI in front of the player. 
 
 **UI**: The UI is themed to present like a musical notation bar, with the notes coming in at 5 different heights corresponding to the bars of the notation. The player must perform the proper interaction for each note when the note has collided with it's corresponding bar.  Score, Song Title, and Combo information will be displayed within the notation, thematically placed to resemble part of the notation.
