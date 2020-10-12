@@ -29,7 +29,7 @@ While playing the game, the player will be required to perform certain controlle
 **Locomotion**: Within the rhythm portion of the game, locomotion will be restricted to room scale movement, as scene in Beat Saber and Deemo.  The environment of the game room will extend beyond the player in order to show the notes easily.
 > Note for Development- As I wish for the room to include a modeled environment and animated characters, to include diagetic elements such as patterns or the models themselves reacting depending on score (such as a tree blooming if you reach 2000 pts, etc), I will need to test to see if this becomes to busy if set on the same plane as the notes themselves, or if elevating the notes and player above is a better solution, though I worry having no floor may become disconcerting to some players.
 
-**## The Music Room:**
+## **The Music Room:**
 As the game is still in the development stage, the Music Room will be a staging area for testing and presenting the various mechanics until the Story and World can be built.  Currently it is being developed as a tutorial-like function to the game play mechanics.
 
 The Music Room contains music stands next to instruments representing the various instrument groups.  On each musical stand will be written instructions on how to recognize and 'play' the notes of that specific group. (Lessons on creating custom textures in progress).  The instruments themselves can be interacted with to produce appropriate sounds, just for the fun and immersion factor (Note for Development: Currently each only produce one sound, which gets annoying fast and breaks immersion.  As time permits, see about adding a randomization of a few different sounds each.)
